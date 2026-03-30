@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>القرآن الكريم</title>
+
+<style>
+body{
+  margin:0;
+  font-family:Tahoma;
+  background:linear-gradient(#0f2027,#203a43,#2c5364);
+  color:white;
+  text-align:center;
+}
+header{
+  padding:15px;
+  font-size:22px;
+  font-weight:bold;
+  background:#00000050;
+}
+.sura{
+  background:#ffffff10;
+  margin:10px;
+  padding:15px;
+  border-radius:10px;
+  cursor:pointer;
+  font-size:18px;
+}
+audio{
+  width:90%;
+  margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>القرآن الكريم</header>
+
+<div class="sura" onclick="play(1)">سورة الفاتحة</div>
+<div class="sura" onclick="play(112)">سورة الإخلاص</div>
+<div class="sura" onclick="play(113)">سورة الفلق</div>
+<div class="sura" onclick="play(114)">سورة الناس</div>
+
+<audio id="player" controls></audio>
+
+<script>
+function play(num){
+  document.getElementById("player").src =
+  "https://server8.mp3quran.net/afs/"+String(num).padStart(3,'0')+".mp3";
+}
+</script>
+
+</body>
+</html>
